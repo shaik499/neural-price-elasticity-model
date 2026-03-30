@@ -1,0 +1,22 @@
+# Neural Price Elasticity Model
+
+## 📌 Overview
+This project predicts price elasticity using a neural network model.
+
+## 🚀 Features
+- LSTM-based multi-task learning
+- Predicts demand & price
+- Uses temporal attention
+
+## 🛠️ Tech Stack
+- Python
+- TensorFlow / PyTorch
+- Pandas, NumPy
+
+## 📊 Results
+- Improved prediction accuracy vs baseline
+
+## ▶️ How to Run
+1. Install requirements
+2. Open notebook
+3. Run all cells
